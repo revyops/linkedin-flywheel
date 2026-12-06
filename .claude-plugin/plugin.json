@@ -1,0 +1,8 @@
+{
+  "name": "linkedin-flywheel",
+  "version": "1.0.0",
+  "description": "Run your LinkedIn as one loop. A post a day, every comment answered, every engager caught and scored, lead bait links that carry the person's record ID, and warm outreach only to people who know you.",
+  "author": { "name": "Ben Reed" },
+  "homepage": "https://revyops.com",
+  "license": "MIT"
+}

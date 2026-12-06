@@ -1,0 +1,13 @@
+{
+  "name": "revyops-flywheel",
+  "owner": { "name": "Ben Reed" },
+  "metadata": { "description": "Six Claude Code skills that run a founder's LinkedIn as one loop: attract, catch, convert." },
+  "plugins": [
+    {
+      "name": "linkedin-flywheel",
+      "source": "./",
+      "description": "Six skills that run your LinkedIn as one loop: a post a day, every comment answered, every engager caught and scored, lead bait links, and warm outreach.",
+      "version": "1.0.0"
+    }
+  ]
+}
